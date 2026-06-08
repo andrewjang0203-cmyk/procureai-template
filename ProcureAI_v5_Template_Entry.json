@@ -1,0 +1,30 @@
+{
+  "entry": {
+    "id": "#1",
+    "title": "Task Title",
+    "step": "1.요청접수",
+    "category": "5DG - Recruitment",
+    "priority": "Critical",
+    "from": "Sender Name",
+    "date": "2026-06-08",
+    "status": "Open",
+    "summary": {
+      "objective": "핵심 목적",
+      "background": "배경 설명",
+      "sourcing_strategy": "TBD",
+      "contract_type": "TBD"
+    },
+    "cpsm": {
+      "scm_budget": "예산 출처 확인",
+      "scm_market": "시장 조사 항목",
+      "ops_timeline": "일정 연계",
+      "ops_risk": "리스크 평가"
+    },
+    "action_plan": [
+      {"p": "P1", "item": "Sourcing/Non-Sourcing 판단"},
+      {"p": "P1", "item": "예산 확인"},
+      {"p": "P2", "item": "타임라인 수립"},
+      {"p": "P3", "item": "회신 및 공유"}
+    ]
+  }
+}
